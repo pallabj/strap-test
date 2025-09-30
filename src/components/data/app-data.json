@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_data_app_data",
+  "info": {
+    "displayName": "appData"
+  },
+  "options": {},
+  "attributes": {
+    "supportEmail": {
+      "type": "string"
+    },
+    "referralLink": {
+      "type": "string"
+    },
+    "whatsappShareLink": {
+      "type": "text"
+    },
+    "metaShareLink": {
+      "type": "text"
+    },
+    "instagramShareLink": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

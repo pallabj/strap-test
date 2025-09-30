@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_ui_title_descriptions",
+  "info": {
+    "displayName": "titleDescription"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "body": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

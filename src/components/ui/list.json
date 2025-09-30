@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_ui_lists",
+  "info": {
+    "displayName": "list"
+  },
+  "options": {},
+  "attributes": {
+    "items": {
+      "type": "component",
+      "component": "ui.text",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
